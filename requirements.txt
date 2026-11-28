@@ -1,0 +1,12 @@
+langchain>=1.0
+langchain-google-genai
+langchain-chroma
+langchain-community
+langchain-text-splitters
+langgraph
+chromadb
+pypdf
+pandas
+matplotlib
+gradio>=6.0
+python-dotenv

@@ -1,0 +1,5 @@
+experiment,retrieval_hit,coverage,keyword_hit,judge_correct,refusal_acc,avg_latency_s
+baseline,1.0,1.0,1.0,1.0,1.0,6.51
+small_chunks,1.0,1.0,1.0,1.0,1.0,7.68
+no_mmr_k6,1.0,1.0,1.0,1.0,1.0,7.62
+agent_mode,0.882,0.882,0.824,0.875,1.0,5.34

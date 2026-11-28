@@ -1,0 +1,7 @@
+.env
+chroma_db/
+eval_runs/
+_test_index/
+__pycache__/
+feedback.jsonl
+data/*.pdf
